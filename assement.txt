@@ -1,0 +1,62 @@
+Rate-Limited Palindrome API + Mini UI
+Goal
+Build a Next.js route handler and a tiny client page:
+POST /api/pal
+
+
+Input JSON: { text: string }
+
+
+Validates: text present, length 1–200, alphanumeric + spaces only
+
+
+Algorithm: return whether text is a palindrome (ignoring spaces & case).
+
+
+Rate limit: per-IP max 5 requests / 60s (in-memory ok).
+
+
+Response:
+
+
+200 { ok:true, isPalindrome:boolean, count:number }
+
+
+400 { ok:false, error:"bad_request" } (invalid input)
+
+
+429 { ok:false, error:"rate_limited" } (over limit)
+Page /pal
+
+
+Input field + “Check” button
+
+
+Calls the API, shows the JSON result or the error code
+
+
+Disable button while loading
+
+
+Expectation: They demo entering strings (e.g., “Never odd or even”) → see isPalindrome: true, and hammer 6+ times to trigger 429.
+O Samuel
+5:02 PM
+// /app/api/pal/route.ts
+import { NextRequest, NextResponse } from "next/server";
+
+export async function POST(req: NextRequest) {
+  // Implement here:
+  // 1) Validate input
+  // 2) Rate limit (5/minute per IP)
+  // 3) Check palindrome
+  // 4) Return correct JSON + status
+}
+// /app/pal/page.tsx
+"use client";
+import { useState } from "react";
+
+export default function PalPage() {
+  // Build a form with input + button
+  // Call the API route
+  // Show result or error
+}
