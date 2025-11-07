@@ -60,3 +60,31 @@ export default function PalPage() {
   // Call the API route
   // Show result or error
 }
+O's Notetaker
+5:06 PM
+Takeaways from the meeting 👉💬 
+
+[ ] Complete the live coding test on rate limiting, palindrome API, and mini UI. (olasunkanmi usman)
+
+See full summary - https://otter.ai/u/35y2Cpumpt_g5SruLlK-M5MWbZk?utm_source=va_chat&utm_content=wrapup_v4&tab=chat&message=6b6fe0e0-a56f-439a-84ff-a8750c48615b
+O Samuel
+5:14 PM
+1. start npm run dev.
+2. Validation test: Show curl/Thunder Client invalid → 400.
+3. Algorithm test: Check a palindrome → true, non-palindrome → false.
+4. Rate-limit test: Call 6x → hit 429.
+5. UI test: Visit /pal, type input, click, see correct results & loading state.
+O Samuel
+5:18 PM
+Acceptance Criteria (quick checklist)
+Validation: 400 on invalid input (missing, >200 chars, non-alnum).
+
+Algorithm: Correct palindrome logic (ignore spaces/case).
+
+Rate limit: 5 req / 60s per IP, returns 429 beyond limit.
+
+Responses: Exact shapes as specified.
+
+UI: Simple input, loading disabled, shows JSON result/error.
+
+Demo: Candidate shows success + rate-limit case live.
