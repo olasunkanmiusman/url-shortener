@@ -35,7 +35,7 @@ A simple and modern URL shortening application built with **Next.js** and **Tail
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/white12381/url-shortener.git
+git clone https://github.com/olasunkanmiusman/url-shortener.git
 cd url-shortener
 ````
 
